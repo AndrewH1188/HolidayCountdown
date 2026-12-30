@@ -5,9 +5,27 @@
     <meta name="viewport"
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Document</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <title>Holiday Countdown</title>
 </head>
 <body>
 
+<div class="pass">
+    <div class="pass__main">
+        <h2>Holiday Countdown</h2>
+        <label for="place">Where are you going?</label>
+        <input id="place" type="text" placeholder="Enter Destination" max-length="30">
+        <label for="date">When do you leave?</label>
+        <input id="date" type="date">
+        <button id="go" type="button">Start countdown</button>
+    </div>
+
+    <div class="pass__stub">
+        <span id="days">?</span>
+        <p id="message" aria-live="polite">Pick a date to begin</p>
+    </div>
+</div>
+
+<script src="assets/scripts.js"></script>
 </body>
 </html>
